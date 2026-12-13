@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para ti 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fondo de corazones y confeti -->
+  <div id="hearts"></div>
+  <canvas id="confetti"></canvas>
+
+  <!-- Música (pon tu archivo como cancion.mp3 en esta misma carpeta) -->
+  <audio id="musica" src="cancion.mp3" loop preload="auto"></audio>
+  <button id="btnMusica" class="musica oculto" aria-label="Pausar o reanudar la música">
+    <span class="barras"><i></i><i></i><i></i><i></i></span>
+    <span id="musicaTexto">Sonando…</span>
+  </button>
+
+  <!-- 1. PANTALLA DE BIENVENIDA -->
+  <section id="intro" class="pantalla activa">
+    <div class="abanico">
+      <figure class="polaroid"><img src="foto1.jpg" alt="Foto 1"></figure>
+      <figure class="polaroid"><img src="foto2.jpg" alt="Foto 2"></figure>
+      <figure class="polaroid"><img src="foto3.jpg" alt="Foto 3"></figure>
+    </div>
+    <h1>Hola, mi abogado 💕</h1>
+    <p class="sub">Tengo algo especial para ti…</p>
+    <button id="btnAbrir" class="btn">Abrir sorpresa 💌</button>
+  </section>
+
+  <!-- 2. GALERÍA DE RECUERDOS -->
+  <section id="galeria" class="pantalla">
+    <h2>Nuestros momentos</h2>
+
+    <div class="carrusel">
+      <button id="btnPrev" class="flecha" aria-label="Foto anterior">‹</button>
+      <figure class="polaroid grande-polaroid">
+        <img id="fotoActual" src="foto1.jpg" alt="Recuerdo">
+        <figcaption id="leyenda"></figcaption>
+      </figure>
+      <button id="btnNext" class="flecha" aria-label="Foto siguiente">›</button>
+    </div>
+
+    <div id="puntos" class="puntos"></div>
+
+    <p id="contador" class="contador oculto"></p>
+    <p id="mensaje" class="mensaje"></p>
+
+    <button id="btnContinuar" class="btn oculto">Hay algo más… 💗</button>
+  </section>
+
+  <!-- 3. LA PREGUNTA -->
+  <section id="pregunta" class="pantalla">
+    <h2><span class="nombre">Antonio</span>…</h2>
+    <p class="sub">Después de todo lo que hemos vivido, quiero preguntarte algo.</p>
+    <h1 class="gran-pregunta">¿Quieres ser mi novio? 💍</h1>
+
+    <div class="botones">
+      <button id="btnSi" class="btn si">Sí 💖</button>
+      <button id="btnNo" class="btn no">No</button>
+    </div>
+  </section>
+
+  <!-- 4. FINAL FELIZ -->
+  <section id="final" class="pantalla">
+    <h1>¡Dijo que sí! 🎉</h1>
+    <div class="collage">
+      <figure class="polaroid"><img src="foto1.jpg" alt="Foto 1"></figure>
+      <figure class="polaroid"><img src="foto2.jpg" alt="Foto 2"></figure>
+      <figure class="polaroid"><img src="foto3.jpg" alt="Foto 3"></figure>
+      <figure class="polaroid"><img src="foto4.jpg" alt="Foto 4"></figure>
+    </div>
+    <p id="textoFinal" class="mensaje"></p>
+    <button id="btnOtraVez" class="btn secundario">Repetir el confeti 🎊</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
